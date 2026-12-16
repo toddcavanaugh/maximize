@@ -4,22 +4,25 @@
 <h1 align="center">Maximize</h1>
 <p align="center">
   <strong>Make the window bigger. Stay on your desktop.</strong><br>
-  Click the green button to fill the screen. Click again to put the window right back.
+  Maximize makes the green button fill your desktop without entering Full Screen.<br>
+  Click again to put the window right back.
 </p>
 <p align="center">
   <strong>Maximize 1.0 · Download coming soon</strong><br>
   <sub>Free for personal and business use · macOS 14 or later · Apple silicon &amp; Intel</sub>
 </p>
 
+## You wanted a bigger window. Where did everything go?
+
+You click the green button to see a few more columns in a spreadsheet. Suddenly the email you were copying numbers from is a swipe away. Even the Dock and menu bar can disappear until you move the pointer to the edge of the screen.
+
+That's macOS Full Screen. It gives the window its own Space. Great for a movie. Less helpful when you're switching between two apps every few seconds.
+
+**Maximize keeps you on the same desktop.** Click the green button and the window fills the available space on that display. Your menu bar and Dock behave as usual. Switch to Mail and back without sliding between Spaces.
+
 ![Before and after: the same window fills the available space between the menu bar and Dock.](images/toggle.svg)
 
-## One button. Two clicks. That's it.
-
-You want more room for a spreadsheet, a browser, or a document. You don't want macOS to move it to another Space. Maximize keeps the menu bar, Dock, and other apps within reach.
-
-- **Click to fill.** Use the available space on the display where you're working.
-- **Click to restore.** Go back to the window's previous size and position.
-- **Keep the exceptions.** Hold Option or Shift for the usual macOS behavior, or exclude individual apps.
+**Click again to restore** the window to its previous size and position. Want the usual green button for a video player? Hold Option or Shift when you click, or exclude that app in Settings.
 
 ## Set it once
 
@@ -30,7 +33,11 @@ Maximize lives in the menu bar, with no extra Dock icon. Turn on launch at login
   <img src="images/permission.png" width="48%" alt="The permission screen explains why Maximize needs Accessibility and offers to open System Settings.">
 </p>
 
-Choose **Get Started** and follow the prompts. Maximize can open Accessibility settings for you. You decide whether to grant access, and you can revoke it at any time.
+1. Open the disk image, drag **Maximize** to **Applications**, then eject the disk image.
+2. Open Maximize from Applications. Choose **Get Started**, then **Request Access**.
+3. Choose **Open Accessibility Settings** if needed. Turn on Maximize, return to the app, and click **Continue**.
+
+Try the green button on a resizable window. Click once to fill, then again to restore.
 
 **Your windows stay private.** Maximize runs on your Mac. No accounts, ads, analytics, or activation server. Window positions are kept in memory only. [Privacy policy](PRIVACY.txt)
 
