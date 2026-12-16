@@ -8,7 +8,7 @@
   Click again to put the window right back.
 </p>
 <p align="center">
-  <strong>Maximize 1.0 · Download coming soon</strong><br>
+  <a href="https://github.com/toddcavanaugh/maximize/releases/download/v1.0/Maximize-1.0.dmg"><img src="images/download.svg" width="260" alt="Download Maximize 1.0 for Mac"></a><br>
   <sub>Free for personal and business use · macOS 14 or later · Apple silicon &amp; Intel</sub>
 </p>
 
