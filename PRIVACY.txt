@@ -1,0 +1,20 @@
+Maximize 1.0 — Privacy Policy
+Publisher: Todd Cavanaugh
+
+Maximize runs on your Mac. The app sends no information to the publisher or third parties. It has no account, advertising, analytics, license server, crash reporting service or automatic updater.
+
+Why it needs permission
+
+macOS grants broad control through Accessibility. Maximize uses this permission to recognize window controls and move and resize other apps' windows. It checks left mouse button presses and releases, click locations, modifier flags and window information. It does not capture typing, take screenshots, or save window titles or contents.
+
+What stays on your Mac
+
+Maximize keeps window identifiers and restore positions in memory, not in a history file. Quitting clears this state. Settings, including which apps you have excluded, are stored locally. Login items and permission approvals are managed by macOS. Technical errors may appear in the local system log.
+
+Your controls
+
+Pause or quit from the menu bar. Remove app exceptions in Settings. You can revoke access in System Settings under Privacy & Security. To uninstall, turn off launch at login, quit, revoke access and move Maximize to the Trash. Local preferences may remain after removal.
+
+Downloads and support
+
+Visiting GitHub, downloading the installer and submitting a support request are separate from running the app. GitHub processes those interactions under its own privacy statement. Anyone can read public issues; do not post personal information, credentials, documents or private logs. For questions about this policy, use the support link at https://github.com/toddcavanaugh/maximize. For vulnerabilities, use GitHub's private security reporting option rather than a public issue.

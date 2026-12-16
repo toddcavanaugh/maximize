@@ -1,0 +1,22 @@
+Maximize 1.0 — Freeware License
+Copyright © 2026 Todd Cavanaugh. All rights reserved.
+
+This agreement covers the official direct-download edition of Maximize 1.0 (bundle version 1.0.0). By installing or using the app, you agree to these terms. If you do not agree, do not install or use it.
+
+What you can do
+
+Todd Cavanaugh grants you a nonexclusive, nontransferable, royalty-free license to install and use an authorized copy of this version on any number of Macs you own or control, for personal or internal business use. You may make private backups and deploy it internally to your organization's Macs. There is no subscription or time limit while you comply with these terms.
+
+Sharing and ownership
+
+Share the official download page, not the app or installer. Without prior written permission, you may not redistribute, mirror, sublicense, sell, rent, repackage, bundle or modify the software, remove notices, or distribute derivative works. These restrictions do not limit rights that applicable law does not allow us to restrict.
+
+Maximize is proprietary, not open source. No rights to the source code, branding or artwork are granted except as needed to use the app as described above. All other rights are reserved. Third-party materials remain the property of their respective owners.
+
+Availability and future editions
+
+The publisher may stop offering downloads immediately, without notice, change distribution channels, or charge for future releases or separate editions, including an App Store edition. This does not end your right to keep using or reinstall this version from your authorized copy. This license does not include future releases, updates, support, continued hosting or access to a paid edition.
+
+Warranty and liability
+
+To the extent permitted by law, the software is provided “as is” without warranties, including implied warranties of merchantability, fitness for a particular purpose and noninfringement. To that same extent, the publisher is not liable for indirect, incidental, special or consequential damages arising from use of the software. Nothing here excludes mandatory consumer rights or liability that cannot lawfully be excluded.

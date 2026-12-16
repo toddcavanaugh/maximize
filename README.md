@@ -1,0 +1,64 @@
+<p align="center">
+  <img src="images/icon.png" width="96" alt="">
+</p>
+<h1 align="center">Maximize</h1>
+<p align="center">
+  <strong>Make the window bigger. Stay on your desktop.</strong><br>
+  Click the green button to fill the screen. Click again to put the window right back.
+</p>
+<p align="center">
+  <strong>Maximize 1.0 · Download coming soon</strong><br>
+  <sub>Free for personal and business use · macOS 14 or later · Apple silicon &amp; Intel</sub>
+</p>
+
+![Before and after: the same window fills the available space between the menu bar and Dock.](images/toggle.svg)
+
+## One button. Two clicks. That's it.
+
+You want more room for a spreadsheet, a browser, or a document. You don't want macOS to move it to another Space. Maximize keeps the menu bar, Dock, and other apps within reach.
+
+- **Click to fill.** Use the available space on the display where you're working.
+- **Click to restore.** Go back to the window's previous size and position.
+- **Keep the exceptions.** Hold Option or Shift for the usual macOS behavior, or exclude individual apps.
+
+## Set it once
+
+Maximize lives in the menu bar, with no extra Dock icon. Turn on launch at login if you want it ready every morning. Prefer a bigger target? Double-click the title bar instead.
+
+<p align="center">
+  <img src="images/welcome.png" width="48%" alt="Maximize’s welcome screen with Get Started and License &amp; Privacy.">
+  <img src="images/permission.png" width="48%" alt="The permission screen explains why Maximize needs Accessibility and offers to open System Settings.">
+</p>
+
+Choose **Get Started** and follow the prompts. Maximize can open Accessibility settings for you. You decide whether to grant access, and you can revoke it at any time.
+
+**Your windows stay private.** Maximize runs on your Mac. No accounts, ads, analytics, or activation server. Window positions are kept in memory only. [Privacy policy](PRIVACY.txt)
+
+## Common questions
+
+<details>
+<summary>Which windows can I maximize?</summary>
+
+Use a focused, resizable window. Maximize leaves dialogs, background windows, and native Full Screen alone. If a window already fills the desktop and Maximize has no saved size for it, the button keeps its usual behavior. Some apps enforce their own size limits.
+
+</details>
+
+<details>
+<summary>How do I pause or remove Maximize?</summary>
+
+Use the menu bar icon to pause. To uninstall, turn off launch at login, quit Maximize, revoke its Accessibility access, and move the app from Applications to the Trash.
+
+</details>
+
+<details>
+<summary>Can I use Maximize at work?</summary>
+
+Yes. The direct-download edition of Maximize 1.0 is free for personal and internal business use, with no device limit or subscription. It is proprietary software. Please share this page instead of redistributing the installer. See the [license](LICENSE.txt) for details.
+
+</details>
+
+---
+
+[Get help](https://github.com/toddcavanaugh/maximize/issues/new) · [Security](SECURITY.md) · [Privacy](PRIVACY.txt) · [License](LICENSE.txt)
+
+© 2026 Todd Cavanaugh. All rights reserved. This repository contains the product page and support materials, not the application's source code.
